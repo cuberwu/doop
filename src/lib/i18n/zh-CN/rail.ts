@@ -14,6 +14,7 @@ export const rail: Catalog['rail'] = {
   noPlanYet: '暂无套餐',
   workspaceCanvases: '全部画布',
   workspacePeople: '成员',
+  workspaceGroups: '用户组',
   workspaceFonts: '字体',
   workspaceAgents: 'Agent',
   workspaceLibraries: '组件库',

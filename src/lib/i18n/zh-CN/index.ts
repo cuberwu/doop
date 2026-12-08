@@ -25,6 +25,7 @@ import { ui } from './ui'
 import { components } from './components'
 import { actions } from './actions'
 import { plans } from './plans'
+import { folders } from './folders'
 
 export const zhCN: Catalog = {
   common,
@@ -53,4 +54,5 @@ export const zhCN: Catalog = {
   components,
   actions,
   plans,
+  folders,
 }
