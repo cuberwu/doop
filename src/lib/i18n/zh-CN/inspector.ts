@@ -22,6 +22,7 @@ export const inspector: Catalog['inspector'] = {
   code: '代码',
   copyHtmlTitle: '复制此画框的 HTML',
   exportHtmlTitle: '将此画框的 HTML 保存为文件',
+  saveHtml: '保存 HTML',
   export: '导出',
   exporting: '导出中…',
   exportingTitle: '此画框仍在导出中',
